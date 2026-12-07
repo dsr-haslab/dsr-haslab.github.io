@@ -398,15 +398,15 @@ team_members:
   ldin:
   number_educ: 3
 
-- name: Enrico Prazeres
-  id:
-  photo: default.png
-  info: BSc Student
-  role: research
-  email:
-  git:
-  ldin:
-  number_educ: 3
+# - name: Enrico Prazeres
+#   id:
+#   photo: default.png
+#   info: BSc Student
+#   role: research
+#   email:
+#   git:
+#   ldin:
+#   number_educ: 3
 
 - name: Gonçalo Faria
   id:
@@ -418,35 +418,35 @@ team_members:
   ldin:
   number_educ: 3
 
-- name: Gonçalo Fernandes
-  id:
-  photo: default.png
-  info: BSc Student
-  role: research
-  email:
-  git:
-  ldin:
-  number_educ: 3
+# - name: Gonçalo Fernandes
+#   id:
+#   photo: default.png
+#   info: BSc Student
+#   role: research
+#   email:
+#   git:
+#   ldin:
+#   number_educ: 3
 
-- name: Gonçalo Monteiro
-  id:
-  photo: default.png
-  info: BSc Student
-  role: research
-  email:
-  git:
-  ldin:
-  number_educ: 3
+# - name: Gonçalo Monteiro
+#   id:
+#   photo: default.png
+#   info: BSc Student
+#   role: research
+#   email:
+#   git:
+#   ldin:
+#   number_educ: 3
 
-- name: Gonçalo Soares
-  id:
-  photo: default.png
-  info: BSc Student
-  role: research
-  email:
-  git:
-  ldin:
-  number_educ: 3
+# - name: Gonçalo Soares
+#   id:
+#   photo: default.png
+#   info: BSc Student
+#   role: research
+#   email:
+#   git:
+#   ldin:
+#   number_educ: 3
 
 - name: Paula Rodrigues
   id: paula.c.rodrigues
