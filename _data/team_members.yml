@@ -254,9 +254,9 @@ team_members:
   photo: default.png
   info: MSc Student
   role: thesis
-  email:
-  git:
-  ldin:
+  email: joao.alves@inesctec.pt
+  git: https://github.com/joaoalves03/
+  ldin: https://www.linkedin.com/in/joaoalves03/
   number_educ: 3
 
 - name: Júlio Pinto
@@ -410,12 +410,12 @@ team_members:
 
 - name: Gonçalo Faria
   id:
-  photo: default.png
+  photo: goncalofaria.png
   info: BSc Student
   role: research
-  email:
-  git:
-  ldin:
+  email: goncalofaria74@gmail.com
+  git: https://github.com/zyndekcodes
+  ldin: https://www.linkedin.com/in/goncalosilvafaria/
   number_educ: 3
 
 # - name: Gonçalo Fernandes
