@@ -370,32 +370,32 @@ team_members:
 
 - name: Nuno Fernandes
   id:
-  photo: default.png
+  photo: nunofernandes.jpg
   info: MSc Student
   role: research
   email: nmpf.2005@gmail.com
-  git:
-  ldin:
+  git: https://github.com/nunom27
+  ldin: https://www.linkedin.com/in/nunom27/
   number_educ: 3
 
 - name: Salomé Faria
   id:
-  photo: default.png
+  photo: salomefaria.jpg
   info: MSc Student
   role: research
-  email:
-  git:
-  ldin:
+  email: salomef@ik.me
+  git: https://github.com/faria-s/
+  ldin: https://www.linkedin.com/in/salom%C3%A9-faria/
   number_educ: 3
 
 - name: Afonso Barros
   id:
-  photo: default.png
+  photo: afonsobarros.jpg
   info: BSc Student
   role: research
-  email:
-  git:
-  ldin:
+  email: afonsocapabarroz@gmail.com
+  git: https://github.com/barros-11
+  ldin: https://www.linkedin.com/in/afonso-barros-47297a327/
   number_educ: 3
 
 # - name: Enrico Prazeres
