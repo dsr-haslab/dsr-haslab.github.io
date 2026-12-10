@@ -300,12 +300,12 @@ team_members:
 
 - name: Rafael Seara
   id:
-  photo: default.png
+  photo: RafaelSeara.jpg
   info: MSc Student
   role: thesis
-  email:
-  git:
-  ldin:
+  email: rafaellseara@hotmail.com
+  git: https://github.com/rafaellseara/
+  ldin: https://www.linkedin.com/in/rafaellseara/
   number_educ: 3
 
 - name: Ricardo Sousa
